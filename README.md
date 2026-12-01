@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="profile-photo.jpg" width="180" alt="Almirah's Profile Photo"/>
+</p>
+
 # Hi there! 👋 I'm Almirah B. Abdul
 
 ### 🎓 BS Information Technology Student | Aspiring IT Professional
