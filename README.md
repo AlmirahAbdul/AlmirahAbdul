@@ -31,7 +31,7 @@ My journey in technology began when I pursued the **Bachelor of Science in Infor
 
 🏫 New Era University
 
-📅 2026 – Present
+📅 2025 – Present
 
 ---
 
